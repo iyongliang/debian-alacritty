@@ -25,10 +25,6 @@ override_dh_auto_clean:
 	cargo clean
 ifeq ($(VENDORED),1)
 	if ! ischroot; then \
-		mkdir -p .cargo; \
-		cargo vendor | head -n -1 > .cargo/config.toml; \
-		echo 'directory = "vendor"' >> .cargo/config.toml; \
-		tar pcfJ vendor.tar.xz vendor; \
 		rm -rf vendor; \
 	fi
 endif

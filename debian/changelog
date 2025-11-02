@@ -1,3 +1,9 @@
+alacritty (0.13.2~focal+20251103) focal; urgency=medium
+
+  * Fix cargo build error
+
+ -- Yongliang Ni <neeyongliang@gmail.com>  Sun, 02 Nov 2025 11:41:19 +0800
+
 alacritty (0.13.2~20.04+20240807) focal; urgency=medium
 
   * Update with upstream
