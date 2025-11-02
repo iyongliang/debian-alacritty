@@ -1,4 +1,10 @@
-alacritty (0.13.2~24.04+20240807) noble; urgency=medium
+alacritty (0.13.2~trixie+20251103) trixie; urgency=medium
+
+  * Fix offline cargo build error
+
+ -- Yongliang Ni <neeyongliang@gmail.com>  Sun, 02 Nov 2025 11:16:59 +0800
+
+alacritty (0.13.2~24.04+20240807) focal; urgency=medium
 
   * Update with upstream
 
