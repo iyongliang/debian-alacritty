@@ -1,3 +1,9 @@
+alacritty (0.13.2~noble+20251103) noble; urgency=medium
+
+  * Build: remove error cargo option
+
+ -- Yongliang Ni <neeyongliang@gmail.com>  Sun, 02 Nov 2025 01:32:11 +0800
+
 alacritty (0.13.2~24.04+20240807) noble; urgency=medium
 
   * Update with upstream
